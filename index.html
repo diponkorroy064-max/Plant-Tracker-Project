@@ -26,11 +26,11 @@
         rel="stylesheet">
 
     <!-- style -->
-     <style>
-        *{
+    <style>
+        * {
             font-family: "Roboto", sans-serif;
         }
-     </style>
+    </style>
 </head>
 
 <body>
@@ -38,19 +38,19 @@
     <header class="w-[80%] mx-auto mt-7 bg-white">
         <h1 class="text-6xl font-bold text-green-500 pb-5">Plant Tracker </h1>
 
-        <!-- Tab / Count Section -->
+        <!-- Tab / Counting Section -->
         <div class="grid grid-cols-3 gap-8">
-            <div class="bg-amber-200 p-4 rounded-xl">
+            <div class="bg-amber-200 py-4 px-8 rounded-xl">
                 <p class="font-bold">Total</p>
                 <p class="font-bold" id="totalCount">0</p>
             </div>
 
-            <div class="bg-green-200 p-4 rounded-xl">
+            <div class="bg-green-200 py-4 px-8 rounded-xl">
                 <p class="font-bold">Thrive</p>
                 <p class="font-bold" id="thrivingCount">0</p>
             </div>
 
-            <div class="bg-red-200 p-4 rounded-xl">
+            <div class="bg-red-200 py-4 px-8 rounded-xl">
                 <p class="font-bold">Struggling</p>
                 <p class="font-bold" id="strugglingCount">0</p>
             </div>
@@ -59,44 +59,42 @@
     </header>
 
     <main class="w-[80%] mx-auto mb-10">
-        <!-- Button Section -->
+
+        <!-- 3 Button Section -->
         <div class="mb-8 flex gap-5">
             <button onclick="toggleStyle('all-filter-btn')" class="btn btn-primary px-5 py-2"
                 id="all-filter-btn">All</button>
 
-            <button onclick="toggleStyle('thriving-filter-btn')" class="btn btn-primary px-5 py-2"
+            <button onclick="toggleStyle('thriving-filter-btn')" class="btn btn-neutral px-5 py-2"
                 id="thriving-filter-btn">Thriving</button>
 
-            <button onclick="toggleStyle('struggling-filter-btn')" class="btn btn-primary px-5 py-2"
+            <button onclick="toggleStyle('struggling-filter-btn')" class="btn btn-neutral px-5 py-2"
                 id="struggling-filter-btn">Struggling</button>
         </div>
 
 
         <!-- Filtered card -->
-        <section id="filtered-section" class="hidden">
-
+        <section id="filtered-section" class="hidden space-y-6">
+            <!-- something will added here -->
         </section>
 
-        <!-- card section -->
+        <!-- All card section -->
         <section id="allCards" class="space-y-6">
 
             <!-- card 1 -->
-            <div class="flex justify-between border p-8">
-                <!-- main part 1 -->
+            <div class="flex justify-between bg-green-500 border p-8 rounded-md">
                 <div class="space-y-6">
-                    <!-- part 1 -->
                     <div>
                         <p class="plantName font-bold pb-3 text-4xl">Plant Name 1</p>
-                        <p class="latinName text-2xl">Latin Name</p>
+                        <p class="latinName text-2xl badge badge-neutral badge-outline p-4">Mango</p>
                     </div>
 
-                    <!-- part 2 -->
                     <div class="flex gap-2">
                         <p class="light bg-gray-200 px-5 py-2">Bright Indicate</p>
                         <p class="water bg-gray-200 px-5 py-2">weekly</p>
                     </div>
-                    <!-- part 3 -->
-                    <p class="statuses">Not applicable</p>
+
+                    <p class="statuses badge badge-secondary">Not applicable</p>
                     <p class="notes">New leaf unfurling by the east window.</p>
 
                     <div class="flex gap-5">
@@ -105,29 +103,26 @@
                     </div>
                 </div>
 
-                <!-- main part 2 -->
                 <div>
                     <button class="btn-delete btn btn-secondary bg-red-200 text-red-600 px-4 py-2">Delete</button>
                 </div>
             </div>
 
             <!-- card 2 -->
-            <div class="flex justify-between border p-8">
-                <!-- main part 1 -->
+            <div class="flex justify-between bg-green-500 border p-8 rounded-md">
                 <div class="space-y-6">
-                    <!-- part 1 -->
+
                     <div>
                         <p class="plantName font-bold pb-3 text-4xl">Plant Name 2</p>
-                        <p class="latinName text-2xl">Latin Name</p>
+                        <p class="latinName text-2xl badge badge-neutral badge-outline p-4">Banana</p>
                     </div>
 
-                    <!-- part 2 -->
                     <div class="flex gap-2">
                         <p class="light bg-gray-200 px-5 py-2">Bright Indicate</p>
                         <p class="water bg-gray-200 px-5 py-2">weekly</p>
                     </div>
-                    <!-- part 3 -->
-                    <p class="statuses">Not applicable</p>
+
+                    <p class="statuses badge badge-secondary">Not applicable</p>
                     <p class="notes">New leaf unfurling by the east window.</p>
 
                     <div class="flex gap-5">
@@ -136,29 +131,27 @@
                     </div>
                 </div>
 
-                <!-- main part 2 -->
+
                 <div>
                     <button class="btn-delete btn btn-secondary bg-red-200 text-red-600 px-4 py-2">Delete</button>
                 </div>
             </div>
 
             <!-- card 3 -->
-            <div class="flex justify-between border p-8">
-                <!-- main part 1 -->
+            <div class="flex justify-between bg-green-500 border p-8 rounded-md">
                 <div class="space-y-6">
-                    <!-- part 1 -->
+
                     <div>
                         <p class="plantName text-4xl pb-3 font-bold">Plant Name 3</p>
-                        <p class="latinName text-2xl">Latin Name</p>
+                        <p class="latinName text-2xl badge badge-neutral badge-outline p-4">Jackfruit</p>
                     </div>
 
-                    <!-- part 2 -->
                     <div class="flex gap-2">
                         <p class="light bg-gray-200 px-5 py-2">Bright Indicate</p>
                         <p class="water bg-gray-200 px-5 py-2">weekly</p>
                     </div>
-                    <!-- part 3 -->
-                    <p class="statuses">Not applicable</p>
+
+                    <p class="statuses badge badge-secondary">Not applicable</p>
                     <p class="notes">New leaf unfurling by the east window.</p>
 
                     <div class="flex gap-5">
@@ -167,14 +160,43 @@
                     </div>
                 </div>
 
-                <!-- main part 2 -->
                 <div>
                     <button class="btn-delete btn btn-secondary bg-red-200 text-red-600 px-4 py-2">Delete</button>
                 </div>
             </div>
+
+            <!-- card 4 -->
+            <div class="flex justify-between bg-green-500 border p-8 rounded-md">
+                <div class="space-y-6">
+
+                    <div>
+                        <p class="plantName text-4xl pb-3 font-bold">Plant Name 4</p>
+                        <p class="latinName text-2xl badge badge-neutral badge-outline p-4">Apple</p>
+                    </div>
+
+                    <div class="flex gap-2">
+                        <p class="light bg-gray-200 px-5 py-2">Bright Indicate</p>
+                        <p class="water bg-gray-200 px-5 py-2">weekly</p>
+                    </div>
+
+                    <p class="statuses badge badge-secondary">Not applicable</p>
+                    <p class="notes">New leaf unfurling by the east window.</p>
+
+                    <div class="flex gap-5">
+                        <button class="thriving-btn btn btn-error bg-green-200 px-4 py-2">Thrive</button>
+                        <button class="struggling-btn btn btn-success bg-red-200 px-4 py-2">Struggle</button>
+                    </div>
+                </div>
+
+                <div>
+                    <button class="btn-delete btn btn-secondary bg-red-200 text-red-600 px-4 py-2">Delete</button>
+                </div>
+            </div>
+
         </section>
     </main>
 
-<script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
+
 </html>
